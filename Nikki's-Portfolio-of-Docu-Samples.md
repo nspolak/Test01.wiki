@@ -14,4 +14,6 @@ Example:
 
 ![Picture of a cute rat](https://github.com/nspolak/Test01/blob/main/CuteRat.jpg)
 
-Email Link: [nikk.s.polak@gmail.com](mailto:nikk.s.polak@gmail.com)
+Email Link: [nikk.s.polak@gmail.com](mailto:nikki.s.polak@gmail.com)
+
+Using link button: [nikki polak](nikki.s.polak@gmail.com)
