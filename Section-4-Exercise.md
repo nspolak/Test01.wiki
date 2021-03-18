@@ -11,6 +11,7 @@ Apply the rules defined in the sample style guide: https://github.com/JordanStan
 
 The calculator Application's Functionality
 The calculator app is to help solve basic mathematical equations such as adding, subtracting, multiplying, and dividing of amounts.
+
 ![Calculator app image](https://github.com/nspolak/Test01/blob/main/Screen-Shot-2016-03-06-at-1.07.53-AM.png)
 
 
