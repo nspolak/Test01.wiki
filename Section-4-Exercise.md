@@ -9,12 +9,17 @@ Apply the rules defined in the sample style guide: https://github.com/JordanStan
 
 # Results
 
-The calculator Application's Functionality
+## The calculator Application's Functionality
 The calculator app is to help solve basic mathematical equations such as adding, subtracting, multiplying, and dividing of amounts.
 
 ![Calculator app image](https://github.com/nspolak/Test01/blob/main/Screen-Shot-2016-03-06-at-1.07.53-AM.png)
 
 
-How to find the Sum of Amounts
+## Adding Amounts
 1. Open the calculator app in the mobile phone
+1. To enter the cost of the coffee, tap the number "1" on the screen
+1. Tap the plus (+) button
+1. To enter the cost of the sandwich, the the number "2" on the screen
+1. To determine the total sum, tap the "=" button
+1. Expected Results: The calculator screen will show the sum of "3". 
  
