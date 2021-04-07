@@ -11,3 +11,5 @@
 * Using screen capturer in mac
 * Using Snipping tool in windows
 * Something in PSO2
+* Setting up Labels in Gmail
+* Writing a test case in TestRail
