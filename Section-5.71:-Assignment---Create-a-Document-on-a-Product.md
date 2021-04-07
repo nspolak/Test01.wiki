@@ -10,3 +10,4 @@
 * Using Snag it
 * Using screen capturer in mac
 * Using Snipping tool in windows
+* Something in PSO2
