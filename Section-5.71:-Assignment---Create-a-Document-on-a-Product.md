@@ -3,6 +3,7 @@
 * Document features in Microsoft Excel
 * What are the features of the github repo.
 * Using Photoshop as an artist
+** Setting up a new file for painting/drawing in.
 * Using InDesign
 * Using Illustrator
 * Using Manga Studio
