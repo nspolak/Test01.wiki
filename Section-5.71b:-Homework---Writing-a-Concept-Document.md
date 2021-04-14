@@ -17,11 +17,23 @@ The Snip & Sketch Tool has the following features:
 * Erasing markings
 * Drawing straight lines or circles 
 
-![Snip & Sketch Tools](https://github.com/nspolak/Test01/blob/main/snipsketch_toolsb.jpg)
+**Add screen shot here of icons for different tool**s
 
 ## Features
 
 ### Taking Screenshots
+![Snip & Sketch Tools](https://github.com/nspolak/Test01/blob/main/snipsketch_toolsb.jpg)
+Snip & Sketch will allow the user to take screenshots in the following ways:
+* Rectangular Snip
+** Define the area in a rectangular shape
+* Freeform Snip
+** Define the area in a freeform shape
+* Window Snip
+** Capture a window on the user's screen
+* Fullscreen Snip
+** Capture the user's entire screen(s)
+
+
 ### Touch Writing
 ### Freestyle Marking
 ### Erasing Markings
