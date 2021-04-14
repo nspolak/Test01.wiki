@@ -25,30 +25,28 @@ The Snip & Sketch Tool has the following features:
 Snip & Sketch will allow the user to take screenshots in the following ways:
 * Rectangular Snip
     * Define the area in a rectangular shape
-
-**Add screenshot example**
-
 * Freeform Snip
     * Define the area in a freeform shape
-
-**Add screenshot example**
-
 * Window Snip
     * Capture a window on the user's screen
-
-**Add screenshot example**
-
 * Fullscreen Snip
     * Capture the user's entire screen(s)
 
-**Add screenshot example**
+**Add screenshot examples**
 
 
 
 ### Touch Writing
+Allows writing with a touch screen.
+
 ### Freestyle Marking
+Allows writing and/or marking with a mouse. The user has the medium choices of Ballpoint pen, Pencil, Highligher. Different sizes and colors can be chosen for each
+ 
 ### Erasing Markings
+Allows the user to delete a Freestyle Marking.
+
 ### Drawing Straight Lines or Circles 
+Allows the user to draw straight lines using the rule of varying lengths and angles. The protractor will allow a user to draw circles of different sizes. 
 
 
 
