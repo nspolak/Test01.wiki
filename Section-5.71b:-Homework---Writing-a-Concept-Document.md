@@ -15,11 +15,11 @@ The Snip & Sketch Tool has the following features:
 
 ## Features
 
-### Taking screenshots (defined area, entire window, entire screen)
-### Touch writing
-### Freestyle marking with different mediums
-### Erasing markings
-### Drawing straight lines or circles 
+### Taking Screenshots
+### Touch Writing
+### Freestyle Marking
+### Erasing Markings
+### Drawing Straight Lines or Circles 
 
 
 
