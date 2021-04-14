@@ -1,4 +1,5 @@
 # Features of the Snip & Sketch Tool
+![Snip & Sketch icon](https://github.com/nspolak/Test01/blob/main/01_StartMenu2.png)
 
 ## Summary
 
