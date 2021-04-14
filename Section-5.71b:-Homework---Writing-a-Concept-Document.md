@@ -21,14 +21,10 @@ The Snip & Sketch Tool has the following features:
 
 ### Taking Screenshots
 Snip & Sketch will allow the user to take screenshots in the following ways:
-* Rectangular Snip
-    * Define the area in a rectangular shape
-* Freeform Snip
-    * Define the area in a freeform shape
-* Window Snip
-    * Capture a window on the user's screen
-* Fullscreen Snip
-    * Capture the user's entire screen(s)
+* Rectangular Snip: Define the area in a rectangular shape
+* Freeform Snip: Define the area in a freeform shape
+* Window Snip: Capture a window on the user's screen
+* Fullscreen Snip: Capture the user's entire screen(s)
 
 **Add screenshot examples**
 
