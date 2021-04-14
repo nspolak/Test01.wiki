@@ -1,8 +1,6 @@
 # Features of the Snip & Sketch Tool
 
-<div align="center">
-         <img src="https://github.com/nspolak/Test01/blob/main/01_StartMenu2.png">
-</div>
+![Snip & Sketch Icon](https://github.com/nspolak/Test01/blob/main/01_StartMenu2.png)
 
 ## Summary
 
