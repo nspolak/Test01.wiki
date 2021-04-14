@@ -6,7 +6,7 @@
 
 ## Summary
 
-This document will cover the features from the Snip & Sketch Tool
+This document will cover the Snip & Sketch Tool features
 
 ## Detailed Overview
 
@@ -16,6 +16,8 @@ The Snip & Sketch Tool has the following features:
 * Freestyle marking with different mediums
 * Erasing markings
 * Drawing straight lines or circles 
+
+![Snip & Sketch Tools](https://github.com/nspolak/Test01/blob/main/snipsketch_toolsb.jpg)
 
 ## Features
 
