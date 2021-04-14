@@ -1,0 +1,26 @@
+# Features of the Snip & Sketch Tool
+
+## Summary
+
+This document will cover the features from the Snip & Sketch Tool
+
+## Detailed Overview
+
+The Snip & Sketch Tool has the following features:
+* Taking screenshots (defined area, entire window, entire screen)
+* Touch writing
+* Freestyle marking with different mediums
+* Erasing markings
+* Drawing straight lines or circles 
+
+## Features
+
+### Taking screenshots (defined area, entire window, entire screen)
+### Touch writing
+### Freestyle marking with different mediums
+### Erasing markings
+### Drawing straight lines or circles 
+
+
+
+
