@@ -39,14 +39,22 @@ Snip & Sketch will allow the user to take screenshots in the following ways:
 ### Touch Writing
 Allows writing with a touch screen.
 
+**Add screenshot examples**
+
 ### Freestyle Marking
-Allows writing and/or marking with a mouse. The user has the medium choices of Ballpoint pen, Pencil, Highligher. Different sizes and colors can be chosen for each
- 
+Allows writing and/or marking with a mouse. The user has the medium choices of Ballpoint pen, Pencil, Highlighter. Different sizes and colors can be chosen for each
+
+**Add screenshot examples**
+
 ### Erasing Markings
 Allows the user to delete a Freestyle Marking.
 
+**Add screenshot examples**
+
 ### Drawing Straight Lines or Circles 
-Allows the user to draw straight lines using the rule of varying lengths and angles. The protractor will allow a user to draw circles of different sizes. 
+Allows the user to draw straight lines using the rule of varying lengths and angles. The protractor will allow a user to draw circles of different sizes.
+
+**Add screenshot examples** 
 
 
 
