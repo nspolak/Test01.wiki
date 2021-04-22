@@ -15,42 +15,51 @@ The Snip & Sketch Tool has the following features:
 * Erasing markings
 * Drawing straight lines or circles 
 
- <div> <a>
-         <img width="400" height="400" src="https://github.com/nspolak/Test01/blob/main/SnipSketch_window.jpg">
- </a> </div>
-
 ## Features
 
-### Taking Screenshots
+### TAKING SCREENSHOTS
 Snip & Sketch will allow the user to take screenshots in the following ways:
 * Rectangular Snip: Define the area in a rectangular shape
 * Freeform Snip: Define the area in a freeform shape
 * Window Snip: Capture a window on the user's screen
 * Fullscreen Snip: Capture the user's entire screen(s)
 
-**Add screenshot examples**
+ <div> <a>
+         <img width="200" height="200" src="https://github.com/nspolak/Test01/blob/main/rectangular%20snip.png"> 
+         <img width="200" height="200" src="https://github.com/nspolak/Test01/blob/main/FreeformSnip.png"> 
+         <img width="300" height="200" src="https://github.com/nspolak/Test01/blob/main/windowsnip.png">
+         <img width="300" height="200" src="https://github.com/nspolak/Test01/blob/main/FullscreenSnip.jpg"> 
+ </a> </div>
 
 
-
-### Touch Writing
+### TOUCH WRITING
 Allows writing with a touch screen.
 
-**Add screenshot examples**
+ <div> <a>
+         <img width="600" height=350" src="https://github.com/nspolak/Test01/blob/main/TourchWriting01.jpg">
+  </a> </div> 
 
-### Freestyle Marking
+### FREESTYLE WRITING
 Allows writing and/or marking with a mouse. The user has the medium choices of Ballpoint pen, Pencil, Highlighter. Different sizes and colors can be chosen for each
 
-**Add screenshot examples**
+ <div> <a>
+         <img width="600" height=400" src=https://github.com/nspolak/Test01/blob/main/FreestyleMarkings.jpg>
+  </a> </div>
 
-### Erasing Markings
+### ERASING MARKING
 Allows the user to delete a Freestyle Marking.
 
-**Add screenshot examples**
+ <div> <a>
+         <img width="600" height=400" src=https://github.com/nspolak/Test01/blob/main/ErasingMarking.jpg>
+  </a> </div>
 
-### Drawing Straight Lines or Circles 
+### DRAWING STRAIGHT LINES OR CIRCLES 
 Allows the user to draw straight lines using the rule of varying lengths and angles. The protractor will allow a user to draw circles of different sizes.
 
-**Add screenshot examples** 
+ <div> <a>
+         <img width="600" height=400" src=https://github.com/nspolak/Test01/blob/main/Ruler01.jpg>
+         <img width="600" height=400" src=https://github.com/nspolak/Test01/blob/main/protractor.jpg>
+  </a> </div>
 
 
 
