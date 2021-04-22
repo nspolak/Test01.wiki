@@ -54,7 +54,7 @@ Allows the user to delete a Freestyle Marking.
   </a> </div>
 
 ### DRAWING STRAIGHT LINES OR CIRCLES 
-Allows the user to draw straight lines using the rule of varying lengths and angles. The protractor will allow a user to draw circles of different sizes.
+Allows the user to draw straight lines using the ruler of varying lengths and angles. The protractor will allow a user to draw circles of different sizes.
 
  <div> <a>
          <img width="600" height=400" src=https://github.com/nspolak/Test01/blob/main/Ruler01.jpg>
