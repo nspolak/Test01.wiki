@@ -36,7 +36,7 @@ Snip & Sketch will allow the user to take screenshots in the following ways:
 Allows writing with a touch screen.
 
  <div> <a>
-         <img width="600" height=350" src="https://github.com/nspolak/Test01/blob/main/TourchWriting01.jpg">
+         <img width="650" height=350" src="https://github.com/nspolak/Test01/blob/main/TourchWriting01.jpg">
   </a> </div> 
 
 ### FREESTYLE WRITING
