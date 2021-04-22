@@ -16,7 +16,7 @@ The Snip & Sketch Tool has the following features:
 * Drawing straight lines or circles 
 
  <div> <a>
-         <img src="https://github.com/nspolak/Test01/blob/main/SnipSketch_window.jpg" style="width:25%;">
+         <width="100" height="100" img src="https://github.com/nspolak/Test01/blob/main/SnipSketch_window.jpg">
  </a> </div>
 
 ## Features
