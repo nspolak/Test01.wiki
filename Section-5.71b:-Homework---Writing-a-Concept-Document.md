@@ -15,9 +15,9 @@ The Snip & Sketch Tool has the following features:
 * Erasing markings
 * Drawing straight lines or circles 
 
-      <a>
-         <img src="https://github.com/nspolak/Test01/blob/main/SnipSketch_window.jpg" style="width:100%;">
-      </a>
+ <div> <a>
+         <img src="https://github.com/nspolak/Test01/blob/main/SnipSketch_window.jpg" style="width:50%;">
+ </a> </div>
 
 ## Features
 
